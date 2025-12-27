@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clone Me Bro</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- ========== FULL SCREEN WRAPPER ========== -->
+    <section class="full-screen-wrapper">
+      <!-- Video Background -->
+      <video autoplay muted loop playsinline class="bg-video">
+        <source src="video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <!-- Overlay Content -->
+      <div class="overlay-content">
+        <!-- Header -->
+        <header class="main-header">
+          <div class="header-container">
+            <div class="logo">
+              <img src="logo.png" alt="Logo" />
+              <span>Bangladesh Investment<br />Development Authority</span>
+            </div>
+            <!-- Hamburger -->
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+            <!-- Navigation -->
+            <nav class="nav-menu" id="navMenu">
+              <a href="#"><span>Home</span></a>
+              <a href="#"><span>BICI Program</span></a>
+              <a href="#"><span>MCI</span></a> <a href="#"><span>LED</span></a>
+              <a href="#"><span>Report & Data</span></a>
+              <a href="#"><span>Resources</span></a>
+              <a href="#"><span>eDirectory</span></a>
+            </nav>
+            <!-- Right -->
+            <div class="header-right">
+              <span class="search-icon" onclick="toggleSearch()">🔍</span>
+              <input type="text" class="search-input" placeholder="Search..." />
+              <span class="lang">🇬🇧 English</span>
+            </div>
+          </div>
+        </header>
+        <!-- Header Text -->
+        <section class="header-text-section">
+          <h1>Bangladesh Investment</h1>
+          <h2>Ecosystem Indices</h2>
+        </section>
+        <!-- Card Slider Section -->
+        <section class="card-slider-section">
+          <div class="slider-container">
+            <!-- Left Arrow -->
+            <button class="slider-btn left-btn">&#10094;</button>
+            <!-- Visible Area -->
+            <div class="slider-viewport">
+              <div class="slider-track">
+                <div class="slider-card">BBX</div>
+                <div class="slider-card">LPI</div>
+                <div class="slider-card">CPPI</div>
+                <div class="slider-card">WTO</div>
+                <div class="slider-card">GDP</div>
+                <div class="slider-card">MPL</div>
+                <div class="slider-card">THK</div>
+              </div>
+            </div>
+            <!-- Right Arrow -->
+            <button class="slider-btn right-btn">&#10095;</button>
+          </div>
+          <!-- Down Arrow -->
+          <div class="slider-down-arrow">&#8595;</div>
+        </section>
+      </div>
+      <!-- overlay-content -->
+    </section>
+    <!-- MUNICIPALITY SECTION -->
+     <sction class="split">
+    <section class="municipality-section">
+      <div class="container">
+        <h2>MCI 2024 Scores</h2>
+        <p>Overall Score: 55.86</p>
+      </div>
+      <section class="Graph-Creation">
+        <div class="Content-Wrapper">
+          <section class="graphsection">
+            <div class="bar-container">
+              <span class="bar-label">75.33</span>
+              <!-- Number on top -->
+              <div class="bar" style="height: 75%"></div>
+              <!-- Bar height from HTML -->
+            </div>
+
+            <div class="bar-container">
+              <span class="bar-label">40.12</span>
+              <div class="bar" style="height: 40%"></div>
+            </div>
+
+            <div class="bar-container">
+              <span class="bar-label">41.96</span>
+              <div class="bar" style="height: 42%"></div>
+            </div>
+
+            <div class="bar-container">
+              <span class="bar-label">75.50</span>
+              <div class="bar" style="height: 76%"></div>
+            </div>
+
+            <div class="bar-container">
+              <span class="bar-label">46.40</span>
+              <div class="bar" style="height: 46%"></div>
+            </div>
+          </section>
+          <section class="belowsection">
+            <div class="line"></div>
+          </section>
+          <section class="Text">
+            <div class="txt">
+              <h6>Regulatory</h6>
+              <h6>Service</h6> 
+              <h6>Deleivery</h6>
+            </div>
+            <div class="txt">
+              <h6>Regulatory</h6>
+              <h6>Governence</h6>
+              <h6>&Institutional</h6>
+               <h6>Efficiencies</h6>
+            </div>
+            <div class="txt">
+              <h6>Services</h6>
+            </div>
+            <div class="txt">
+              <h6>Technology</h6>
+              <h6>Adaption</h6>
+            </div>
+            <div class="txt">
+              <h6>Economic</h6>
+              <h6>Potential&</h6>
+              <h6>Sectors</h6>
+            </div>
+          </section>
+        </div>
+      </section>
+    </section>
+    <section class="Map">
+      <img src="mapBD.webp" alt="image description" class="My-desh-Image"/>
+    </section>
+    </sction>
+    <script src="index.js"></script>
+  </body>
+</html>
