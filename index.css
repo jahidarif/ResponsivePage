@@ -1,22 +1,22 @@
-/* ================== RESET ================== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-} /* ================== BODY ================== */
+} 
 html,
 body {
   font-family: Arial, sans-serif;
   background: #fff;
   overflow-x: hidden;
-} /* ================== FULL SCREEN WRAPPER ================== */
+} 
 .full-screen-wrapper {
   position: relative;
   width: 100%;
   height: 100vh;
   overflow: hidden;
   z-index: 0;
-} /* VIDEO BACKGROUND */
+} 
 .bg-video {
   position: absolute;
   top: 0;
@@ -25,7 +25,7 @@ body {
   height: 100%;
   object-fit: cover;
   z-index: -1;
-} /* OVERLAY CONTENT */
+} 
 .overlay-content {
   position: relative;
   width: 100%;
@@ -34,7 +34,7 @@ body {
   flex-direction: column;
   justify-content: flex-start;
   z-index: 1;
-} /* ================== HEADER ================== */
+} 
 .main-header {
   position: sticky;
   top: 0;
@@ -48,7 +48,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-} /* LOGO */
+}
 .logo {
   display: flex;
   align-items: center;
@@ -58,7 +58,7 @@ body {
 }
 .logo img {
   width: 38px;
-} /* NAVIGATION */
+} 
 .nav-menu a {
   color: #fff;
   text-decoration: none;
@@ -79,9 +79,13 @@ body {
   background: #6aff4f;
   transition: width 0.3s;
 }
+.nav-menu a span {
+  position: relative;
+  display: inline-block; 
+}
 .nav-menu a:hover span::before {
   width: 100%;
-} /* HEADER RIGHT SECTION */
+} 
 .header-right {
   display: flex;
   align-items: center;
@@ -102,7 +106,7 @@ body {
   font-size: 22px;
   color: #fff;
   cursor: pointer;
-} /* HEADER TEXT SECTION */
+} 
 .header-text-section {
   text-align: center;
   margin-top: 40px;
@@ -116,8 +120,8 @@ body {
 .header-text-section h2 {
   font-size: 24px;
   font-weight: normal;
-  color: #6aff4f;
-} /* CARD SLIDER SECTION */
+
+} 
 .card-slider-section {
   margin-top: 60px;
   text-align: center;
@@ -171,18 +175,18 @@ body {
 }
 .split {
   display: flex;
-  width: 100%;       /* safer than 100vw */
-  min-height: 100vh; /* safer than 100vh */
+  width: 100%;      
+  min-height: 100vh;
 }
 .municipality-section {
   background: #fff;
   color: #1a1a1a;
   padding: 50px 150px;
-  text-align: left;          /* align text to left side */
-  flex: 1;                   /* take half of split container by default */
-  height: 100%;              /* full height of parent */
-  align-items: start;        /* align content to top */
-  justify-content: flex-start; /* align content to left */
+  text-align: left;          
+  flex: 1;                  
+  height: 100%;             
+  align-items: start;        
+  justify-content: flex-start; 
   box-sizing: border-box;
   position: relative;
 }
@@ -208,8 +212,8 @@ body {
 .graphsection {
   display: flex;
   justify-content: space-around;
-  align-items: flex-end;       /* bars stick to bottom */
-  height: 300px;               /* height of graph */
+  align-items: flex-end;       
+  height: 300px;               
   padding: 0 50px;
   gap: 30px;
   position: relative;
@@ -217,21 +221,21 @@ body {
 }
 .bar-container {
   display: flex;
-  flex-direction: column;  /* stack label above bar */
-  align-items: center;     /* center horizontally */
-  justify-content: flex-end; /* push bar to bottom */
+  flex-direction: column;  
+  align-items: center;    
+  justify-content: flex-end; 
   width: 50px;
   height: 100%;
 }
 
 .bar-label {
-  margin-bottom: 5px; /* gap between label and bar */
+  margin-bottom: 5px; 
 }
 
 .bar {
   width: 50px;
   background: brown;
-  height: auto; /* height set via inline style */
+  height: auto; 
 }
 
 .belowsection{
@@ -239,16 +243,16 @@ body {
    padding: 0px 50px 0px 50px;
 }
 .line {
-  height: 2px;      /* thickness */
-  width: 400px;     /* length of line */
+  height: 2px;     
+  width: 400px;    
   background: black;
 }
 .Text{
   position: relative;
   display: flex;
   justify-content: space-around;
-  align-items: flex-end;       /* bars stick to bottom */
-  height: 100px;               /* height of graph */
+  align-items: flex-end;      
+  height: 100px;              
   padding: 0 50px;
   gap: 30px;
   position: relative;
@@ -257,9 +261,9 @@ body {
 .txt{
   position: relative;
   display: flex;
-  flex-direction: column;  /* stack label above bar */
-  align-items: center;     /* center horizontally */
-  justify-content: flex-start; /* push bar to bottom */
+  flex-direction: column;  
+  align-items: center;   
+  justify-content: flex-start; 
   width: 50px;
   height: 100%;
 }
@@ -267,11 +271,11 @@ body {
   background: #fff;
   color: #1a1a1a;
   padding: 50px 50px 50px 50px;
-  text-align: left;          /* align text to left side */
-  flex: 1;                   /* take half of split container by default */
-  height: 100%;              /* full height of parent */
-  align-items: start;        /* align content to top */
-  justify-content: flex-start; /* align content to left */
+  text-align: left;          
+  flex: 1;                  
+  height: 100%;             
+  align-items: start;       
+  justify-content: flex-start; 
   box-sizing: border-box;
   position: relative;
 }
@@ -279,7 +283,7 @@ body {
   width:100%;
   height:100%;
 }
-@media (max-width: 992px) {
+@media (max-width:700px) {
 
   .hamburger {
     display: block;
@@ -298,6 +302,105 @@ body {
     display: flex;
   }
   .logo span {
+    display: none;
+  }
+  .slider-viewport {
+   width: 230px;
+  overflow: hidden;
+}
+  .split{
+    padding:40px;
+  }
+  .municipality-section {
+  background: #fff;
+  color: #1a1a1a;
+  padding: 0px;
+  text-align: left;       
+  flex: 1;                   
+  height: 100%;            
+  align-items: start;       
+  justify-content: flex-start; 
+  box-sizing: border-box;
+  position: relative;
+}
+.municipality-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.municipality-section p {
+  font-size: 24px;
+  font-weight: normal;
+} 
+.Graph-Creation
+{
+   padding: 0px;
+   width: 350px;
+}
+.Content-Wrapper
+{
+  background:  #f2f2f2;
+  padding:0px 0px 2px 0px;
+}
+.graphsection {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;       
+  height: 300px;               
+  padding: 0 0px;
+  gap: 30px;
+  position: relative;
+  background: #f2f2f2;
+}
+.bar-container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  justify-content: flex-end; 
+  width: 30px;
+  height: 100%;
+}
+
+.bar-label {
+  margin-bottom: 2px;
+}
+
+.bar {
+  width: 20px;
+  background: brown;
+  height: auto; 
+}
+
+.belowsection{
+  position:relative;
+  padding: 0 0px;
+}
+.line {
+  height: 2px;     
+  width: 350px;     
+  background: black;
+}
+.Text{
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;       
+  height: 100px;              
+  padding: 0 5px;
+  gap: 30px;
+  position: relative;
+  background: #f2f2f2;
+}
+.txt{
+  position: relative;
+  display: flex;
+  flex-direction: column;  
+  align-items: center;    
+  justify-content: flex-start; 
+  width: 30px;
+  height: 100%;
+}
+  .Map{
     display: none;
   }
 }
